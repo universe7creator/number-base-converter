@@ -1,0 +1,14 @@
+{
+  "name": "number-base-converter",
+  "version": "1.0.0",
+  "description": "Convert numbers between Binary, Octal, Decimal, and Hexadecimal instantly with visual breakdown",
+  "main": "api/process.js",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "vercel-build": "echo 'Build complete'"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
